@@ -1,7 +1,0 @@
-[cadastro.php](https://github.com/user-attachments/files/35587703/cadastro.php)
-[conexao.php](https://github.com/user-attachments/files/35587705/conexao.php)[painel.php](https://github.com/user-attachments/files/35587712/painel.php)
-[logout.php](https://github.com/user-attachments/files/35587711/logout.php)
-[login.php](https://github.com/user-attachments/files/35587710/login.php)
-[KK-JS.js](https://github.com/user-attachments/files/35587709/KK-JS.js)
-[KK-CSS.css](https://github.com/user-attachments/files/35587707/KK-CSS.css)
-[index.php](https://github.com/user-attachments/files/35587706/index.php)
